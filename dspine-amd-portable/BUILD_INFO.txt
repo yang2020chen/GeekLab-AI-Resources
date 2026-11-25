@@ -1,0 +1,52 @@
+DSpine AMD Portable v1.0 (English)
+=================================
+Purpose: internal English build derived from the validated v1.0 package; public
+         redistribution is gated by the licence audit (see licenses\LICENSE_AUDIT.md).
+Build date: 2026-11-25
+Package: DSpine-AMD-Portable-v1.0-EN (tool-only ZIP, models are not included)
+
+Engine
+------
+Upstream: Ajay9o9/llama.cpp, branch dspine, commit 4703b7d6ffc3a5978f9b6956ad2420052e172f8b
+Build: Windows 11 + ROCm/TheRock clang 24.0.0, gfx1100, local build (NOT rebuilt for this
+       task; no algorithm or kernel changes). Version string: llama-server 1.0.0-dev
+       (build 0), Clang 24.0.0 for Windows AMD64.
+Patches: 3 minimal build patches (cmake macro quoting, STRINGIFY, Windows via CMake HIP
+       language) recorded with task #199; MIT-licensed upstream, patches available on request.
+
+Binaries
+--------
+llama-server.exe                 57482D65AEB09319B0E7CC8DEE690450ECE5FC1FACCEAA900F52A66F2BBBD3EF
+llama-server-impl.dll            E4CE2217C61FAD1A5841D1B720C8F036899A1D10552295BBA13C7BCB1488645A
+llama-common.dll                 B70A2680754D9817AEFCE796172D1472C45EF60CB77AEC4C721ED976893EEF82
+llama.dll                        A5EC2A1344D38EEBEB1C56ED26C24F1E77A131E6562FEA9CBAE19E17A8482E3C
+ggml.dll                         491D7429C93D44AE3D48D097B220A9A0FCA6991EEE512E04A2F589AAAD6C5F22
+ggml-base.dll                    325866D104DA92079D24D025D78E627CD6331FA393BEC899BE95D11EA20B68E5
+ggml-cpu.dll                     D8945CE8C4893F1A0A8D5CFD99E87EAB0FF424EA729B877C19CA6338034387EB
+ggml-hip.dll                     C368EAEDA79AC2C7A784ED55EB6C8192CA09E0ACD24ACA64B0D34ED8C105B7FB
+mtmd.dll                         73770A2415ABB00719371A188E551A5C41198094587BE89A60E7510B81D4CC65
+
+Runtime (TheRock portable SDK, HIP 7.17)
+----------------------------------------
+hipblas.dll / rocblas.dll / rocsolver.dll / libhipblaslt.dll / libtensilelite-host.dll /
+origami.dll / rocm_kpack.dll, plus runtime\rocblas\ (gfx1100 kernel data, .co/.hsaco/.dat)
+amdhip64_7.dll                   HIP runtime fallback (the AMD driver copy in System32 is
+                                 normally used first by the Windows search order)
+VC++ runtime                     NOT bundled. The engine imports msvcp140.dll,
+                                 vcruntime140.dll and vcruntime140_1.dll, which the user
+                                 installs via the official Microsoft Visual C++ 2015-2022
+                                 Redistributable (x64). The launcher checks them before
+                                 starting (minimum 14.20, i.e. the VS2019 generation that
+                                 first ships vcruntime140_1.dll) and stops with an
+                                 English message + official download link if missing.
+                                 See scripts\vc-runtime.ps1.
+
+Models (reused, not downloaded or redistributed)
+------------------------------------------------
+See docs\MODELS.md: exact files, pinned revisions, byte sizes and SHA-256. Licences:
+apache-2.0 (model cards of unsloth and aj9o9 repositories, checked 2026-11-25).
+
+Licences
+--------
+See licenses\NOTICE.md and licenses\LICENSE_AUDIT.md (per-component PASS / UNVERIFIED with
+evidence links and the two decisions still needed before public distribution).
