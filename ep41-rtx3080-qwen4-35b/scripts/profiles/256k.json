@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "256k",
+  "menu": "3",
+  "label": "256K 超长（262,144 tokens）",
+  "short_label": "256K 超长",
+  "context_tokens": 262144,
+  "budget_note": "262,144 总容量；#260 已用 261,447 实填两轮验证，TTFT 约 95 s",
+  "evidence_source": "Issue #260 256K 实填专项（PASS）",
+  "reasoning_effort": "off",
+  "open_browser": false,
+  "model_name": "qwen4-35b-a3b",
+  "tokenizer": "{MODEL_DIR}\\pack-trunk40\\tokenizer",
+  "env": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "STRATA_MTP_STAGE0": "1",
+    "STRATA_NO_ARENA_THP": "1"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1
+  },
+  "args": [
+    "--pack", "{MODEL_DIR}\\pack-trunk40",
+    "--native", "{MODEL_DIR}\\qwen4-35b-a3b-trunk40.gguf",
+    "--native-dense-gguf", "{MODEL_DIR}\\qwen4-35b-a3b-trunk40.gguf",
+    "--ple-gguf", "{MODEL_DIR}\\ple\\Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf",
+    "--expert-profile", "{MODEL_DIR}\\expert-profile.bin",
+    "--expert-cache", "auto",
+    "--prefill", "auto",
+    "--max-context", "262144",
+    "--kv", "int8",
+    "--kv-resident", "16384",
+    "--vram-reserve-mib", "512",
+    "--mtp", "{MODEL_DIR}\\mtp\\rt",
+    "--spec", "4",
+    "--spec-min-p", "0.5",
+    "--prompt-cache", "0",
+    "--conversation-cache-mib", "0",
+    "--gpu", "0"
+  ]
+}

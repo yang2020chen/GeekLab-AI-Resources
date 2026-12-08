@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "model_id": "qwen4-35b-a3b",
+  "display_name": "Qwen4-35B-A3B",
+  "package_name": "Qwen4-35B-Portable",
+  "package_version": "V1.2",
+  "dist_subdir": "Qwen4-35B",
+  "bat_stem": "QWEN4",
+  "quant_short": "UD-IQ4_XS",
+  "quant_summary": "UD-IQ4_XS · Q8_0 MTP (spec4/min-p0.5) · INT8 KV (resident 16384)",
+  "default_port": 8097,
+  "default_chat_port": 8098,
+  "min_free_vram_mib": 9000,
+  "min_free_ram_gb": 50,
+  "recommended_tier": "128k",
+  "tiers": [
+    {
+      "slot": "1",
+      "id": "128k",
+      "file": "128k.json",
+      "available": true
+    },
+    {
+      "slot": "2",
+      "id": "64k",
+      "file": "64k.json",
+      "available": true
+    },
+    {
+      "slot": "3",
+      "id": "256k",
+      "file": "256k.json",
+      "available": true
+    }
+  ],
+  "required_marker": "pack-trunk40\\index.txt",
+  "asset_location_hint": "例如包含 pack-trunk40、trunk40 GGUF、ple、mtp 与 expert-profile.bin 的目录",
+  "api_example_prompt": "你好",
+  "provenance_note": "Issue #260 sealed config A & 256K verified baseline (RTX 3080 10GB)"
+}
