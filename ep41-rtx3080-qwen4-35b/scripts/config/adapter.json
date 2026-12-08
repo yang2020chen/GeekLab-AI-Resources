@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "engine_id": "strata",
+  "engine_short_name": "Strata",
+  "engine_version_short": "0.1.75.1",
+  "backend_short": "CUDA 13",
+  "engine_display": "Strata Q4 Lite 0.1.75.1 CUDA13 (build ecd2427a19c2+cuda13.0) / control 0.2.28",
+  "engine_rel": "engine",
+  "control_rel": "control",
+  "native_web_label": "Strata 原生网页",
+  "native_web_thinking_note": "Strata 原生网页（Chat settings）初始默认 High，与服务端默认独立；在网页内关闭思考请打开 Chat settings 选 None（立即回答）并点击 Apply。",
+  "runtime_components_note": "随包已完整封装引擎（engine\\）与 Control 运行时（control\\）",
+  "prerequisites": [
+    "Windows 10 / 11 x64",
+    "NVIDIA 显卡及驱动 >= 580.65（RTX 3080 10GB 实测驱动 610.88）"
+  ],
+  "capabilities": {
+    "native_web": true,
+    "native_web_route": "/",
+    "thinking_supported": true,
+    "thinking_default": "off",
+    "thinking_levels": ["off", "low", "medium", "high"],
+    "thinking_api_note": "chat_template_kwargs.enable_thinking=false（或 reasoning_effort=none）",
+    "thinking_api_example_field": "\"chat_template_kwargs\":{\"enable_thinking\":false}",
+    "lan_auth_supported": true,
+    "lan_auth_mode": "bearer_api_key",
+    "metrics_supported": true,
+    "live_thinking_sync": true
+  },
+  "archives": {
+    "engine": {
+      "filename": "strata-q4-lite-0.1.75.1-windows-x86_64-cuda-cuda13.tar.gz",
+      "sha256": "09c07620d847c1baa2b82956fbd83fad15fd3d1831e06f42c0945c7934c5ab10",
+      "bytes": 613451733
+    },
+    "control": {
+      "filename": "strata-control-0.1.75.1-windows-x86_64.zip",
+      "sha256": "16ffcd8b9388c99cb4b1cd34ac424278001d5ae9b991131694838e1756ae612e",
+      "bytes": 63516272
+    }
+  },
+  "required_engine_files": [
+    { "rel": "engine-component.json", "bytes": 0, "sha256": "" },
+    { "rel": "BUILD.json", "bytes": 264, "sha256": "941a8e90758c9c2b11a45fb8238595d110a40e65e45079086e700599aa4ed49c" },
+    { "rel": "strata.exe", "bytes": 222637568, "sha256": "9a128aa075d3e06d4f945ba4dfb87f05a2b6a46a6d87e0f49aad984b68151e0d" },
+    { "rel": "strata-q4-lite.exe", "bytes": 204927488, "sha256": "af1872b84fdc3b372bcf4bffacc71ea1a866d510a95266d012186f2255c32e34" },
+    { "rel": "strata-vision.exe", "bytes": 1271808, "sha256": "25e8a4c772842efb8a0d186bbb8a1138ccb9cde7ae5dcc7fc30562c35f1ccb5a" },
+    { "rel": "cublas64_13.dll", "bytes": 51776624, "sha256": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61" },
+    { "rel": "cublasLt64_13.dll", "bytes": 478140016, "sha256": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1" },
+    { "rel": "MSVCP140.dll", "bytes": 557496, "sha256": "20076bc0e3fcb1842cab77dfe8ef816bc099b887c25329847a83e71c98765639" },
+    { "rel": "VCRUNTIME140.dll", "bytes": 124272, "sha256": "b23a5c9ee132fbb72d970165de052f332209992eb4568616b7802052edc4f398" },
+    { "rel": "VCRUNTIME140_1.dll", "bytes": 49592, "sha256": "c3feb5700b1cbe6ace93e64e286b6394970e52d36b3b643d8243a1771077d210" },
+    { "rel": "licenses/microsoft-vc-runtime.txt", "bytes": 1270, "sha256": "e02e451759799a067911e6212514f734ed00f4a9b42d6808614f6b836b732725" },
+    { "rel": "licenses/nvidia-cuda-runtime.txt", "bytes": 137241, "sha256": "119821dbcfec261b8874373d9110615e93c0409aab5526fecdda0b0078289d9e" },
+    { "rel": "licenses/strata-static-components.txt", "bytes": 4867, "sha256": "f97bbda06aaa8aac6160b93afbbf02f92b7982e02f837d5dcea71d8481e88107" }
+  ],
+  "required_control_files": [
+    "BUNDLE.json",
+    "VERSION",
+    "COMMIT",
+    "bin/strata.cmd",
+    "python/python.exe",
+    "serve/server.py",
+    "serve/frontend.py",
+    "serve/web/index.html",
+    "serve/web/app.js",
+    "serve/web/monitor.html"
+  ]
+}

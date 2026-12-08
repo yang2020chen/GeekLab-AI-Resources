@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "source": "Issue #260 sealed model assets (Qwen4-35B-A3B UD-IQ4_XS + Q8_0 MTP)",
+  "files": [
+    {
+      "rel": "expert-profile.bin",
+      "bytes": 81944,
+      "sha256": "2d2b771dcf90d3a9d56b0ebb4180717eade94adbf4392308dfe90782040a292c"
+    },
+    {
+      "rel": "qwen4-35b-a3b-trunk40.gguf",
+      "bytes": 19922402432,
+      "sha256": "2d1d1cd54a2020ada6740f8b629ab2a82348f710751d67750ba477958e6fe7f7"
+    },
+    {
+      "rel": "mtp\\rt\\dense.bin",
+      "bytes": 1148401664,
+      "sha256": "eb8cd753a595a9bc74cf90d887b61cc685a12b312fc3691d8d93877752e78b60"
+    },
+    {
+      "rel": "mtp\\rt\\dense.txt",
+      "bytes": 1773,
+      "sha256": "12f8f22058d619faedb2db2827ddd56b53634c35d610073fdad3301821235017"
+    },
+    {
+      "rel": "mtp\\rt\\experts.bin",
+      "bytes": 855638016,
+      "sha256": "1a5c664e05796ecb46cf2dccf53f0c8b7725862798f740b88df5fae4ee9b067b"
+    },
+    {
+      "rel": "mtp\\rt\\experts.txt",
+      "bytes": 93,
+      "sha256": "a691c21d8f93d6a5474799799bcf17c1cfa7002dab09d00da1227d9b2cd9c8fc"
+    },
+    {
+      "rel": "pack-trunk40\\compat-bf16.json",
+      "bytes": 33926,
+      "sha256": "425ff3be805e3e921a6034fbdab02195fb2e1c0e3fa632ce1fd18b3835bb2b8f"
+    },
+    {
+      "rel": "pack-trunk40\\conversions.json",
+      "bytes": 136783,
+      "sha256": "e02c4c059aa34a92a8145e559b0c9918cf4d001ecc071abe7843bd4ee6e6a020"
+    },
+    {
+      "rel": "pack-trunk40\\dense.bin",
+      "bytes": 809652736,
+      "sha256": "b2331b0e37ff151357dfc4a6eb8f420f73db57b66be736adb23924e520f01612"
+    },
+    {
+      "rel": "pack-trunk40\\index.txt",
+      "bytes": 77117,
+      "sha256": "6a1ec683daaa2d8e6e831df067226dca96259724d47202ac27efc596d40cb3ea"
+    },
+    {
+      "rel": "pack-trunk40\\native_experts.txt",
+      "bytes": 2698,
+      "sha256": "02ab0b15575299df250410d87c6f81e6b5415e85d02573f3af551f7be2020cdd"
+    },
+    {
+      "rel": "pack-trunk40\\tokenizer\\chat_template.jinja",
+      "bytes": 11373,
+      "sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78"
+    },
+    {
+      "rel": "pack-trunk40\\tokenizer\\merges.txt",
+      "bytes": 3600844,
+      "sha256": "080cf95432173729d160346b7882bd2a644b07f7a3813a3eb73f4e66787bfde9"
+    },
+    {
+      "rel": "pack-trunk40\\tokenizer\\token_type.json",
+      "bytes": 744960,
+      "sha256": "4b6efcb1612066847b5ad7522d44908d311484f022bd521f470daa621c29db36"
+    },
+    {
+      "rel": "pack-trunk40\\tokenizer\\tokenizer.json",
+      "bytes": 536,
+      "sha256": "3fb7a67360ce4d41c7092eb6411f8f4925bed65ea99cbe57ed19f2ffe4ae7ea5"
+    },
+    {
+      "rel": "pack-trunk40\\tokenizer\\vocab.json",
+      "bytes": 5737005,
+      "sha256": "4ba64f0332abcfb0b600b7df1537d1e836e68009d5fb7cdb77339738dc6365c4"
+    },
+    {
+      "rel": "ple\\Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf",
+      "bytes": 11520258240,
+      "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+    }
+  ]
+}

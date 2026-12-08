@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "package_version": "V1.2",
+  "model_id": "qwen4-35b-a3b",
+  "model_dir": "",
+  "port": 8097,
+  "chat_port": 8098,
+  "bind_mode": "loopback",
+  "lan_ip": "",
+  "thinking_mode": "off",
+  "auto_open": true,
+  "default_profile": "128k",
+  "verify_assets": true,
+  "fingerprints": {}
+}
