@@ -1,0 +1,51 @@
+{
+  "package_name": "EP26_Qwen3.8_27B_Pi_LoRA_Agent_资料包_v1",
+  "content_id": "WK-20261119-QWEN38-27B-PI-LORA",
+  "created_at": "2026-11-19T15:08:04Z",
+  "contains_model_weights": false,
+  "expected_external_weights": {
+    "base_model": "Qwen3.8-27B-UD-Q5_K_M.gguf (19,771,509,664 bytes)",
+    "lora_adapter": {
+      "filename": "Qwen3.8-27B-pi-lora-F16.gguf",
+      "bytes": 318802304,
+      "sha256": "A64F91844F19E67DA500D8628BDF9383AA334E61B7AB687805802E7D272D7B67"
+    }
+  },
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 2006,
+      "sha256": "bea1a834e2ef5adfa2509013dec5c1cb98b42bf37f4d9cb7762bde0461d03d79"
+    },
+    {
+      "name": "diag_Q5_K_M_excerpt.log",
+      "bytes": 2262,
+      "sha256": "0eeb77a6bad2aae43ffa74082d9f13f04e7659b6fbbb3f5a04758197055a3b7e"
+    },
+    {
+      "name": "hard8_paired_results.csv",
+      "bytes": 2649,
+      "sha256": "dc7e207b7d621d0c5f4953a5d3fc495929f636cb2149754280e54995cb243eec"
+    },
+    {
+      "name": "round170_scorecard.csv",
+      "bytes": 1458,
+      "sha256": "734f96b2a9792631495cadaeb99f57dd71a22ac282518cc14693602905c6f7b9"
+    },
+    {
+      "name": "start_qwen38_27b_pi_lora.bat",
+      "bytes": 600,
+      "sha256": "a480048d08455b22e1a3b74b5ff2602c48a4a816d3f18b3de3f4d8482d10581c"
+    },
+    {
+      "name": "start_qwen38_27b_pi_lora.ps1",
+      "bytes": 514,
+      "sha256": "c8115e26f2bb3a6c3666d71f13f07e2b2218b6a1c0021be3df6a9092dff30678"
+    },
+    {
+      "name": "trace_verification_summary.md",
+      "bytes": 3400,
+      "sha256": "420a4e7c7d71cd26e9aaed4400320690e098dc3456b6b7254666f0b5fb71ac18"
+    }
+  ]
+}

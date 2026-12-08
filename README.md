@@ -48,3 +48,7 @@ The launcher scripts and documentation in this repository are licensed under the
 ## RTX 3080 · Qwen4-35B-A3B launcher scripts V1.2
 
 [EP41 companion scripts and Windows setup](ep41-rtx3080-qwen4-35b/). The download includes the launcher source and Strata presets. Get the engine, runtime and model assets separately.
+
+## Qwen3.8-27B · 319MB Pi LoRA launcher scripts & traces (EP26)
+
+[EP26 companion scripts and benchmark traces](ep26-qwen38-27b-pi-lora/). The download includes the Windows / launchers and paired evaluation CSVs. Obtain  and model/LoRA weights separately.

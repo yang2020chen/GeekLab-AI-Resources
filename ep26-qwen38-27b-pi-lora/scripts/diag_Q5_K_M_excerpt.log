@@ -1,0 +1,26 @@
+0.00.837.752 W model has unused tensor blk.64.nextn.hnorm.weight (size = 20480 bytes) -- ignoring
+0.00.837.783 W model has unused tensor blk.64.nextn.shared_head_norm.weight (size = 20480 bytes) -- ignoring
+0.02.634.602 I load_tensors: offloading output layer to GPU
+0.02.634.609 I load_tensors: offloading 64 repeating layers to GPU
+0.02.634.610 I load_tensors: offloaded 66/66 layers to GPU
+0.02.634.615 I load_tensors:   CPU_Mapped model buffer size =   682.03 MiB
+0.02.634.616 I load_tensors:      Vulkan0 model buffer size = 17828.31 MiB
+0.09.379.835 I llama_adapter_lora_init: loading lora adapter from 'D:\AgentBench\Qwen3.8-27B-pi-lora-F16.gguf' ...
+0.09.380.404 I llama_adapter_lora_init_impl: Dumping metadata keys/values.
+0.09.380.411 I llama_adapter_lora_init_impl: - kv   0:                       general.architecture str              = qwen35
+0.09.380.413 I llama_adapter_lora_init_impl: - kv   1:                               general.type str              = adapter
+0.09.380.414 I llama_adapter_lora_init_impl: - kv   2:                               adapter.type str              = lora
+0.09.380.417 I llama_adapter_lora_init_impl: - kv   3:                               general.name str              = Cbb199Ec5C3642697D998A0Ad8E31730229473C7
+0.09.380.423 I llama_adapter_lora_init_impl: - kv   4:                         adapter.lora.alpha f32              = 64.000000
+0.09.380.424 I llama_adapter_lora_init_impl: - kv   5:               general.quantization_version u32              = 2
+0.09.392.964 I llama_adapter_lora_init_impl:    Vulkan0 LoRA buffer size =   304.00 MiB
+0.09.520.181 I llama_adapter_lora_init_impl: loaded 512 tensors from lora file
+0.09.521.585 I cmn  common_init_: added <|endoftext|> logit bias = -inf
+0.09.521.589 I cmn  common_init_: added <|im_end|> logit bias = -inf
+0.09.521.590 I cmn  common_init_: added <|fim_pad|> logit bias = -inf
+0.09.521.591 I cmn  common_init_: added <|repo_name|> logit bias = -inf
+0.09.521.592 I cmn  common_init_: added <|file_sep|> logit bias = -inf
+0.09.522.236 I llama_context: constructing llama_context
+0.09.522.245 I llama_context: n_seq_max             = 1
+0.09.522.245 I llama_context: n_ctx                 = 32768
+0.09.522.246 I llama_context: n_ctx_seq             = 32768
