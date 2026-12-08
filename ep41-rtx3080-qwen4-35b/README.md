@@ -40,5 +40,5 @@ The GeekLab AI scripts, presets and documentation distributed here use the [MIT 
 ## Companion article and video
 
 - **English article** — PENDING.
-- **GeekLab AI companion video** — PENDING.
+- [GeekLab AI companion video](https://www.youtube.com/watch?v=TNu-P7zUOWw).
 - Chinese references — [EP41 setup and benchmark](https://blog.757688.xyz/rtx-3080-10gb-qwen4-35b-strata-106-tps-256k-guide/), [玩客笔记 YouTube](https://www.youtube.com/watch?v=VX1oWEJmpDY), [Bilibili](https://www.bilibili.com/video/BV1mqkozaEGY/).
