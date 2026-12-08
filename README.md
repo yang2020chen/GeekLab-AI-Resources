@@ -51,4 +51,4 @@ The launcher scripts and documentation in this repository are licensed under the
 
 ## Qwen3.8-27B · 319MB Pi LoRA launcher scripts & traces (EP26)
 
-[EP26 companion scripts and benchmark traces](ep26-qwen38-27b-pi-lora/). The download includes the Windows / launchers and paired evaluation CSVs. Obtain  and model/LoRA weights separately.
+[EP26 companion scripts and benchmark traces](ep26-qwen38-27b-pi-lora/). The download includes the Windows `.bat`/`.ps1` launchers and paired evaluation CSVs. Obtain `llama.cpp` and model/LoRA weights separately.
