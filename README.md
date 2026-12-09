@@ -45,6 +45,10 @@ Also includes local loopback-only **Web Chat UI** (`http://127.0.0.1:8080/`), **
 
 The launcher scripts and documentation in this repository are licensed under the [MIT License](LICENSE). Bundled upstream `llama.cpp` and AMD ROCm/HIP runtime components retain their original MIT / BSD-3-Clause licenses; see [`dspine-amd-portable/licenses/NOTICE.md`](dspine-amd-portable/licenses/NOTICE.md) and [`dspine-amd-portable/licenses/LICENSE_AUDIT.md`](dspine-amd-portable/licenses/LICENSE_AUDIT.md).
 
+## RTX 3060 12GB · Qwen4-35B-A3B launcher scripts V1.0 (EP42)
+
+[EP42 companion launcher scripts and Windows setup](ep42-rtx3060-qwen4-35b/). Includes the self-made PowerShell/Python launcher source and frozen Strata `0.1.77` 128K/256K presets verified on a PCIe Gen3 ×16 RTX 3060 12GB + 48GB RAM PC (`102.9 tok/s` everyday avg; `96.7 / 91.4 tok/s` cold full-fill medians). Obtain Strata `0.1.77` engine, Control runtime, and external model assets separately.
+
 ## RTX 3080 · Qwen4-35B-A3B launcher scripts V1.2
 
 [EP41 companion scripts and Windows setup](ep41-rtx3080-qwen4-35b/). The download includes the launcher source and Strata presets. Get the engine, runtime and model assets separately.

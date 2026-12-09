@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "model_id": "qwen4-35b-a3b-rtx3060",
+  "display_name": "Qwen4-35B-A3B (RTX 3060 12GB)",
+  "package_name": "Qwen4-35B-RTX3060-Portable",
+  "package_version": "V1.0",
+  "dist_subdir": "Qwen4-35B-RTX3060",
+  "bat_stem": "QWEN4-3060",
+  "quant_short": "UD-IQ4_XS",
+  "quant_summary": "UD-IQ4_XS · 新版 Q8_0 MTP (spec3/lookup12) · INT8 KV (resident 16384 · reserve 128)",
+  "default_port": 8097,
+  "default_chat_port": 8098,
+  "min_free_vram_mib": 11450,
+  "min_free_ram_gb": 40,
+  "recommended_tier": "128k",
+  "tiers": [
+    {
+      "slot": "1",
+      "id": "128k",
+      "file": "128k.json",
+      "available": true
+    },
+    {
+      "slot": "2",
+      "id": "256k",
+      "file": "256k.json",
+      "available": true
+    },
+    {
+      "slot": "3",
+      "id": "reserved",
+      "file": "",
+      "available": false,
+      "reason": "RTX 3060 仅配置已实测 128K / 256K 两档"
+    }
+  ],
+  "required_marker": "model\\B\\pack-trunk40\\index.txt",
+  "asset_location_hint": "例如包含 model\\B\\pack-trunk40、model\\shared 与 phase2\\mtp-rt 的模型根目录",
+  "api_example_prompt": "你好",
+  "provenance_note": "Issue #270 封板配置：RTX 3060 12GB + 48GB RAM（128K: 2044.6 prefill / 96.7 decode；256K: 1775.9 prefill / 91.4 decode）"
+}

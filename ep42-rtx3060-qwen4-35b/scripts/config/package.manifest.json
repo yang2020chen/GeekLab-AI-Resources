@@ -1,0 +1,103 @@
+{
+    "schema_version":  "1.0",
+    "package_name":  "Qwen4-35B-RTX3060-Portable",
+    "package_version":  "V1.0",
+    "model_id":  "qwen4-35b-a3b-rtx3060",
+    "adapter_id":  "strata",
+    "template_commit":  "b39280d58a793df6dab283c8da65ec6244c7e6b7",
+    "lock_mode":  "locked",
+    "built_at_utc":  "2026-12-09T06:35:13.1845060Z",
+    "native_web":  true,
+    "skill_sha256":  "8956482da5b7ba2eef84985d5f35332a82a63a78bf0fef33973476b12719dbfe",
+    "builder_sha256":  "6e3545c5883cc33390d1a26a083cbf8da54c211e30e403e9601034c290367232",
+    "template_hashes":  {
+                            "core/Launcher.ps1":  "21216af66de8c4f45680f6fa5f82dd1cae9b7c6a52f06240dc531d5d7405c252",
+                            "core/LauncherCore.ps1":  "1410aa0a53d4fde339e76bbea1fccafe4a5f7f4af2a43b397702707d9eeceb89",
+                            "monitor/MonitorView.ps1":  "bfc51a6f80988f32e1908e77312d429c8e72463744988701b413a13f5a3e6e70",
+                            "START.bat.tmpl":  "4b8f10d79af2673d8a75174f4c2f2e79672d41c011ba03247b8c1d92756f17d4",
+                            "STOP.bat.tmpl":  "fcddaac60777eb4ecb7dba581e22cbd4bf81d7728dacd366a955685e4c962fc0",
+                            "ui/LauncherUI.ps1":  "3403386c2484520067f9fb6cd6d21dc3de8b9bc6710fe748051f4c7a8497f1e9",
+                            "ui/UiComponents.ps1":  "c2e7218e0d065ae63405a9f32cd48ffb735d5326557e951e2a17178445d5ce6c",
+                            "web/chat.html":  "170a519d76a788f2dc3b39d5c7559988b5c909776daf26a497347ca116bfae44",
+                            "web/ChatWebServer.ps1":  "b99b617d905682e153efc11cd1c29da595edc0c7c090c4041d4d245ac21ff8e0"
+                        },
+    "adapter_hashes":  {
+                           "adapter.manifest.json":  "e8ad390e70457dd62788acda0a492aac06ce2a64013e64768949bb6d885635fa",
+                           "send_ctrl_break.py":  "fc3a045faa19f3c3c33c481ad005c9fc8a4827d4f5789c7ac4762cd2a51c28f1",
+                           "serve_supervisor.py":  "b3f3a116bff192c081893efe8633459f11ed4fe517f2729b8cda88b4f3a08021",
+                           "StrataAdapter.ps1":  "543dc02a3d284d73741918388a3086bc2aa96b27c51adc561b74d482cfd83a34"
+                       },
+    "profile_hashes":  {
+                           "128k.json":  "38969e3a3af8f2dd2ae15d07cd7aefdd6ef8cfec80d0fa8fb5b613bf628530c8",
+                           "256k.json":  "bd66bd3dea06ee88bf74f4328afd011bc299c886900eb3af8216405501edd773",
+                           "assets.manifest.json":  "f4f17cee9f82cebd525f59dfb49328177316d5dad909a377971b5050744c33f0",
+                           "model.json":  "bd5ea6594b803b1125ef8b647a581c9b406b6c9b8217639d373265a7afb30cc3"
+                       },
+    "engine_files":  [
+                         {
+                             "rel":  "engine-component.json",
+                             "bytes":  2384,
+                             "sha256":  "1af380761003de9aa809cf1843a85351fb959fca3ad8d76bdf25bf9b9bb477ae"
+                         },
+                         {
+                             "rel":  "BUILD.json",
+                             "bytes":  262,
+                             "sha256":  "f5a2a3a9a2759daca606c2ac61ffb55fe2db9ae7e667b70e1f5ffbec337b9d79"
+                         },
+                         {
+                             "rel":  "strata.exe",
+                             "bytes":  243638272,
+                             "sha256":  "b0d4e9bca17a823753905d8aa49218fdb7f7fcad15318150362c542c8d4816f3"
+                         },
+                         {
+                             "rel":  "strata-q4-lite.exe",
+                             "bytes":  387279872,
+                             "sha256":  "7016d4bb7d0a38fd2f7f5debaf2d1a35c41adf48a1e8034bbea2d0531115d63c"
+                         },
+                         {
+                             "rel":  "strata-vision.exe",
+                             "bytes":  1271808,
+                             "sha256":  "d268ba43633c6f8c9708e567f55c85fcc70caa32d7424d91bcee701b030be27d"
+                         },
+                         {
+                             "rel":  "cublas64_13.dll",
+                             "bytes":  51776624,
+                             "sha256":  "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61"
+                         },
+                         {
+                             "rel":  "cublasLt64_13.dll",
+                             "bytes":  478140016,
+                             "sha256":  "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1"
+                         },
+                         {
+                             "rel":  "MSVCP140.dll",
+                             "bytes":  557496,
+                             "sha256":  "20076bc0e3fcb1842cab77dfe8ef816bc099b887c25329847a83e71c98765639"
+                         },
+                         {
+                             "rel":  "VCRUNTIME140.dll",
+                             "bytes":  124272,
+                             "sha256":  "b23a5c9ee132fbb72d970165de052f332209992eb4568616b7802052edc4f398"
+                         },
+                         {
+                             "rel":  "VCRUNTIME140_1.dll",
+                             "bytes":  49592,
+                             "sha256":  "c3feb5700b1cbe6ace93e64e286b6394970e52d36b3b643d8243a1771077d210"
+                         },
+                         {
+                             "rel":  "licenses/microsoft-vc-runtime.txt",
+                             "bytes":  1270,
+                             "sha256":  "e02e451759799a067911e6212514f734ed00f4a9b42d6808614f6b836b732725"
+                         },
+                         {
+                             "rel":  "licenses/nvidia-cuda-runtime.txt",
+                             "bytes":  137241,
+                             "sha256":  "119821dbcfec261b8874373d9110615e93c0409aab5526fecdda0b0078289d9e"
+                         },
+                         {
+                             "rel":  "licenses/strata-static-components.txt",
+                             "bytes":  4867,
+                             "sha256":  "f97bbda06aaa8aac6160b93afbbf02f92b7982e02f837d5dcea71d8481e88107"
+                         }
+                     ]
+}

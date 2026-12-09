@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "256k",
+  "menu": "2",
+  "label": "256K 超长（262,144 tokens）",
+  "short_label": "256K 超长",
+  "context_tokens": 262144,
+  "budget_note": "262,144 总容量；#270 256k_best 实测 256,961 tok：Prefill 1775.9 / Decode 91.4 tok/s，峰值 VRAM 11,389 MiB",
+  "evidence_source": "Issue #270 256k_best.json (Strata 0.1.77 + 新版 MTP e45bb952)",
+  "reasoning_effort": "off",
+  "open_browser": false,
+  "model_name": "qwen4-35b-a3b",
+  "tokenizer": "{MODEL_DIR}\\model\\B\\pack-trunk40\\tokenizer",
+  "env": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "STRATA_MTP_STAGE0": "1",
+    "STRATA_NO_ARENA_THP": "1"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1
+  },
+  "args": [
+    "--pack", "{MODEL_DIR}\\model\\B\\pack-trunk40",
+    "--native", "{MODEL_DIR}\\model\\B\\qwen4-35b-a3b-trunk40.gguf",
+    "--native-dense-gguf", "{MODEL_DIR}\\model\\B\\qwen4-35b-a3b-trunk40.gguf",
+    "--ple-gguf", "{MODEL_DIR}\\model\\shared\\Qwen4-35B-A3B-engram-table-IQ4_NL.gguf",
+    "--expert-profile", "{MODEL_DIR}\\model\\shared\\profile-40x256.bin",
+    "--expert-cache", "auto",
+    "--prefill", "8192",
+    "--max-context", "262144",
+    "--kv", "int8",
+    "--kv-resident", "16384",
+    "--vram-reserve-mib", "128",
+    "--mtp", "{MODEL_DIR}\\phase2\\mtp-rt",
+    "--spec", "3",
+    "--spec-min-p", "0.5",
+    "--suffix-draft", "3",
+    "--lookup-max-t", "12",
+    "--prompt-cache", "0",
+    "--conversation-cache-mib", "0",
+    "--gpu", "0"
+  ]
+}
