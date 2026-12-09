@@ -1,8 +1,12 @@
 {
-  "package_name": "EP26_Qwen3.8_27B_Pi_LoRA_Agent_资料包_v1",
+  "package_name": "ep26-qwen38-27b-pi-lora-scripts",
+  "package_revision": "v1.1-sanitized-loopback",
   "content_id": "WK-20261119-QWEN38-27B-PI-LORA",
-  "created_at": "2026-11-19T15:08:04Z",
+  "updated_at": "2026-12-09T03:14:41Z",
   "contains_model_weights": false,
+  "contains_engine_binaries": false,
+  "default_bind_host": "127.0.0.1",
+  "sanitization_note": "Derived from the EP26 benchmark pack with default binding tightened to 127.0.0.1 and machine-specific paths/host identifiers removed; benchmark metrics and grades are unchanged.",
   "expected_external_weights": {
     "base_model": "Qwen3.8-27B-UD-Q5_K_M.gguf (19,771,509,664 bytes)",
     "lora_adapter": {
@@ -13,14 +17,14 @@
   },
   "files": [
     {
-      "name": "README.md",
-      "bytes": 2006,
-      "sha256": "bea1a834e2ef5adfa2509013dec5c1cb98b42bf37f4d9cb7762bde0461d03d79"
+      "name": "LICENSE",
+      "bytes": 1067,
+      "sha256": "4d41a5ef174fd7fdb495b5fa08959b51f3788ff2d4746f0cf473c8e1723237c1"
     },
     {
       "name": "diag_Q5_K_M_excerpt.log",
-      "bytes": 2262,
-      "sha256": "0eeb77a6bad2aae43ffa74082d9f13f04e7659b6fbbb3f5a04758197055a3b7e"
+      "bytes": 2261,
+      "sha256": "6b1e2a8dad3f06b3ad4b8ac56cb96a6ff15a0d11566770cb8ef52233bfdca550"
     },
     {
       "name": "hard8_paired_results.csv",
@@ -29,23 +33,23 @@
     },
     {
       "name": "round170_scorecard.csv",
-      "bytes": 1458,
-      "sha256": "734f96b2a9792631495cadaeb99f57dd71a22ac282518cc14693602905c6f7b9"
+      "bytes": 1402,
+      "sha256": "c562487e947753f3b1a5923b86814ae109aceb7721409951a4584f9a3117a63b"
     },
     {
       "name": "start_qwen38_27b_pi_lora.bat",
-      "bytes": 600,
-      "sha256": "a480048d08455b22e1a3b74b5ff2602c48a4a816d3f18b3de3f4d8482d10581c"
+      "bytes": 1069,
+      "sha256": "13232f5ea52cddb27df6e28d6ae302a3c7950c32b59111e53853567e2fa71b17"
     },
     {
       "name": "start_qwen38_27b_pi_lora.ps1",
-      "bytes": 514,
-      "sha256": "c8115e26f2bb3a6c3666d71f13f07e2b2218b6a1c0021be3df6a9092dff30678"
+      "bytes": 790,
+      "sha256": "fd509027c8e53a1cd9ec730427ec403e3517b623c652b9b5aba9c7f2527cb7e2"
     },
     {
       "name": "trace_verification_summary.md",
-      "bytes": 3400,
-      "sha256": "420a4e7c7d71cd26e9aaed4400320690e098dc3456b6b7254666f0b5fb71ac18"
+      "bytes": 3335,
+      "sha256": "3ee9761dc3769403fd8b3f51e28f087fed86e49dea57bd866a31db8904c0aad1"
     }
   ]
 }

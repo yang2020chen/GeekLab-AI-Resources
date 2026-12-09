@@ -1,14 +1,14 @@
 # Windows 原始日志与轨迹核验摘要
 
 - 核验日期：2026-11-19
-- 拉取来源：`666@192.168.0.110`（`D:\AgentBench\` 只读复制到 `sources/windows-raw/`）
+- 拉取来源：Windows 11 实测主机（脱敏归档副本）
 - 哈希校验：全部 17 份已拉取文件见 `sha256_verified.json`，其中 13 份在交接索引/CSV 中声明期望 SHA256 的文件 **100% 一致（0 失败）**；敏感凭据正则扫描命中 **0 条**。
 
 ## 一、LoRA 实装与显存核验（`diag_Q5_K_M.log`）
 
 - 设备：`Vulkan0 : AMD Radeon RX 7900 XTX (24560 MiB, 23740 MiB free)`
-- 底座模型：`D:\Qwen3.8 27B Q5\Qwen3.8-27B-UD-Q5_K_M.gguf`（866 tensors，66/66 层卸载至 GPU，`Vulkan0 model buffer size = 17828.31 MiB`，`CPU_Mapped = 682.03 MiB`）
-- LoRA 适配器：`D:\AgentBench\Qwen3.8-27B-pi-lora-F16.gguf`（`general.architecture = qwen35`，`adapter.lora.alpha = 64.0`）
+- 底座模型：`Qwen3.8-27B-UD-Q5_K_M.gguf`（866 tensors，66/66 层卸载至 GPU，`Vulkan0 model buffer size = 17828.31 MiB`，`CPU_Mapped = 682.03 MiB`）
+- LoRA 适配器：`Qwen3.8-27B-pi-lora-F16.gguf`（`general.architecture = qwen35`，`adapter.lora.alpha = 64.0`）
 - 加载实证：`Vulkan0 LoRA buffer size = 304.00 MiB`，`loaded 512 tensors from lora file`，`Vulkan0 KV buffer size = 2048.00 MiB`
 - 推理解码速度（`round170_llama_server_lora.daemon.log` / `round171_llama_server_lora.daemon.log`）：单 token 解码约 `86.0~87.2 ms/token`（约 `11.5 tokens/s`），证实端到端省时并非靠单卡解码暴涨，而是靠减少轮次与输出 Token。
 
